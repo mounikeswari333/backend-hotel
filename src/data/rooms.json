@@ -1,0 +1,130 @@
+[
+  {
+    "room_number": "B101",
+    "type": "AC",
+    "price": 4200,
+    "city": "Bengaluru",
+    "hotel_name": "Emerald Stay",
+    "image_url": "https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?auto=format&fit=crop&w=1400&q=80"
+  },
+  {
+    "room_number": "B102",
+    "type": "Non-AC",
+    "price": 2800,
+    "city": "Bengaluru",
+    "hotel_name": "Emerald Stay",
+    "image_url": "https://images.unsplash.com/photo-1566665797739-1674de7a421a?auto=format&fit=crop&w=1400&q=80"
+  },
+  {
+    "room_number": "H201",
+    "type": "AC",
+    "price": 3900,
+    "city": "Hyderabad",
+    "hotel_name": "Skyline Suites",
+    "image_url": "https://images.unsplash.com/photo-1631049307264-da0ec9d70304?auto=format&fit=crop&w=1400&q=80"
+  },
+  {
+    "room_number": "H202",
+    "type": "Non-AC",
+    "price": 2500,
+    "city": "Hyderabad",
+    "hotel_name": "Skyline Suites",
+    "image_url": "https://images.unsplash.com/photo-1590490360182-c33d57733427?auto=format&fit=crop&w=1400&q=80"
+  },
+  {
+    "room_number": "M301",
+    "type": "AC",
+    "price": 5200,
+    "city": "Mumbai",
+    "hotel_name": "Coastal Cove",
+    "image_url": "https://images.unsplash.com/photo-1455587734955-081b22074882?auto=format&fit=crop&w=1400&q=80"
+  },
+  {
+    "room_number": "C401",
+    "type": "Non-AC",
+    "price": 2200,
+    "city": "Chennai",
+    "hotel_name": "Palm Residency",
+    "image_url": "https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&fit=crop&w=1400&q=80"
+  },
+  {
+    "room_number": "P501",
+    "type": "AC",
+    "price": 3600,
+    "city": "Pune",
+    "hotel_name": "Green Nest",
+    "image_url": "https://images.unsplash.com/photo-1616594039964-3be3f6e94f6a?auto=format&fit=crop&w=1400&q=80"
+  },
+  {
+    "room_number": "D601",
+    "type": "AC",
+    "price": 4700,
+    "city": "Delhi",
+    "hotel_name": "Capital Comfort",
+    "image_url": "https://images.unsplash.com/photo-1505691938895-1758d7feb511?auto=format&fit=crop&w=1400&q=80"
+  },
+  {
+    "room_number": "BL701",
+    "type": "AC",
+    "price": 5600,
+    "city": "Bengaluru",
+    "hotel_name": "Lakeview Palace",
+    "image_url": "https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?auto=format&fit=crop&w=1400&q=80"
+  },
+  {
+    "room_number": "BL702",
+    "type": "Non-AC",
+    "price": 3200,
+    "city": "Bengaluru",
+    "hotel_name": "Lakeview Palace",
+    "image_url": "https://images.unsplash.com/photo-1560448204-603b3fc33ddc?auto=format&fit=crop&w=1400&q=80"
+  },
+  {
+    "room_number": "HP801",
+    "type": "AC",
+    "price": 4800,
+    "city": "Hyderabad",
+    "hotel_name": "Pearl Grande",
+    "image_url": "https://images.unsplash.com/photo-1618773928121-c32242e63f39?auto=format&fit=crop&w=1400&q=80"
+  },
+  {
+    "room_number": "MB901",
+    "type": "AC",
+    "price": 6100,
+    "city": "Mumbai",
+    "hotel_name": "Marine Crown",
+    "image_url": "https://images.unsplash.com/photo-1551882547-ff40c63fe5fa?auto=format&fit=crop&w=1400&q=80"
+  },
+  {
+    "room_number": "MB902",
+    "type": "Non-AC",
+    "price": 3600,
+    "city": "Mumbai",
+    "hotel_name": "Marine Crown",
+    "image_url": "https://images.unsplash.com/photo-1554995207-c18c203602cb?auto=format&fit=crop&w=1400&q=80"
+  },
+  {
+    "room_number": "CB1001",
+    "type": "AC",
+    "price": 4300,
+    "city": "Chennai",
+    "hotel_name": "Bay Breeze Inn",
+    "image_url": "https://images.unsplash.com/photo-1590490359683-658d3d23f972?auto=format&fit=crop&w=1400&q=80"
+  },
+  {
+    "room_number": "PN1101",
+    "type": "AC",
+    "price": 4100,
+    "city": "Pune",
+    "hotel_name": "City Nest Suites",
+    "image_url": "https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?auto=format&fit=crop&w=1400&q=80"
+  },
+  {
+    "room_number": "DR1201",
+    "type": "AC",
+    "price": 5200,
+    "city": "Delhi",
+    "hotel_name": "Royal Metro Stay",
+    "image_url": "https://images.unsplash.com/photo-1595576508898-0ad5c879a061?auto=format&fit=crop&w=1400&q=80"
+  }
+]

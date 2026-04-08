@@ -1,0 +1,59 @@
+[
+  {
+    "id": 1,
+    "city": "Bengaluru",
+    "name": "Emerald Stay",
+    "area": "Indiranagar"
+  },
+  {
+    "id": 2,
+    "city": "Hyderabad",
+    "name": "Skyline Suites",
+    "area": "Hitech City"
+  },
+  { "id": 3, "city": "Mumbai", "name": "Coastal Cove", "area": "Bandra" },
+  { "id": 4, "city": "Chennai", "name": "Palm Residency", "area": "T Nagar" },
+  { "id": 5, "city": "Pune", "name": "Green Nest", "area": "Koregaon Park" },
+  {
+    "id": 6,
+    "city": "Delhi",
+    "name": "Capital Comfort",
+    "area": "Connaught Place"
+  },
+  {
+    "id": 7,
+    "city": "Bengaluru",
+    "name": "Lakeview Palace",
+    "area": "MG Road"
+  },
+  {
+    "id": 8,
+    "city": "Hyderabad",
+    "name": "Pearl Grande",
+    "area": "Banjara Hills"
+  },
+  {
+    "id": 9,
+    "city": "Mumbai",
+    "name": "Marine Crown",
+    "area": "Marine Drive"
+  },
+  {
+    "id": 10,
+    "city": "Chennai",
+    "name": "Bay Breeze Inn",
+    "area": "Velachery"
+  },
+  {
+    "id": 11,
+    "city": "Pune",
+    "name": "City Nest Suites",
+    "area": "Viman Nagar"
+  },
+  {
+    "id": 12,
+    "city": "Delhi",
+    "name": "Royal Metro Stay",
+    "area": "Karol Bagh"
+  }
+]
